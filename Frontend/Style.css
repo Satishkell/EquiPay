@@ -1,0 +1,62 @@
+*{
+    margin:0;
+    font-family:arial;
+    border:border-box;
+}
+.navbar{
+    height:60px;
+    background-color: #FFFFFF;
+    color: #64748B;
+    display:flex;
+    align-items:center;
+    justify-content:flex-start;
+    border-bottom: 2px solid #E5E7EB;
+    
+
+}
+/* bring all elements in one line */
+.nav-line{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav-logo{
+    height:100%;
+    width:160px;
+    margin-left: 20px;
+    margin-right: 410px;
+}
+.logo{
+    background-image: url("Equipay-logo.png");
+    height:50px;
+    width: 100%;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+}
+.logo-name{
+    font-family:Arial, Helvetica, sans-serif ;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: black;
+}
+.border{
+    border-bottom: 1.3px solid transparent;
+}
+.border:hover{
+    border-bottom: 1.3px solid #64748B;
+}
+.nav-keywords{
+    /* margin-right: ; */
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.nav-margin{
+    margin-left: 130px;
+}
+.nav-register{
+    width:100%;
+}
