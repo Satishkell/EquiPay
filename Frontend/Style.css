@@ -95,5 +95,39 @@
     background-image: url("EquiPay-Hero-1.png");
     background-size: cover;
     background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
 
+}
+
+.hero-msg{
+    display: flex;
+    margin-left: 80px;
+    margin-bottom: 100px;
+}
+.hero-start{
+    font-size: 1rem;
+    font-weight: 500;
+    color:white;
+    background-color: #16A36A;
+    height: 40px;
+    width: 150px;
+    border: 2px solid #16A36A;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.hero-learn{
+    font-size: 1rem;
+    font-weight: 500;
+    color:#16A36A;
+    height: 40px;
+    width: 150px;
+    border: 2px solid #16A36A;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 30px;
 }
